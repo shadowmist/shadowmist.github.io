@@ -7,7 +7,7 @@ tags: [frida, jadx, mobile-hacking-lab, reverse-engineering]
 ---
 
 
-This is my learnong log for the Strings CTF from Mobile Hacking Lab. It's a beginner CTF. Since this is a learning log it's not a normal CTF walkthrough, just a record of how I solved this.
+This is my learning log for the Strings CTF from Mobile Hacking Lab. It's a beginner CTF. Since this is a learning log it's not a normal CTF walkthrough, just a record of how I solved this.
 
 
 First I opened up jadx for a look at the app
