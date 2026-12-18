@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Strings CTF Learning Log (Mobile Hacking Lab)"
-date: 2026-11-17
+date: 2026-12-17
 categories: [android, frida, ctf]
 tags: [frida, jadx, mobile-hacking-lab, reverse-engineering]
 ---
